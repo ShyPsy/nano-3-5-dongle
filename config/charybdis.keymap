@@ -284,13 +284,13 @@
             display-name = "Navigation";
             bindings = <
             // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮Nav╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-                  &kp EQUAL       &kp N7        &kp N8        &kp N9       &kp RBKT          &kp ESC      &kp PG_UP       &kp UP      &kp PG_DN      &kp F11
+               &kp KP_MULTIPLY    &kp N7        &kp N8        &kp N9     &kp KP_PLUS         &kp ESC      &kp PG_UP       &kp UP      &kp PG_DN      &kp F11
             // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ 1 ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-                 &kp KP_MINUS     &kp N4        &kp N5        &kp N6     &kp KP_PLUS         &kp RET       &kp LEFT      &kp DOWN     &kp RIGHT     &kp LSHFT
+                 &kp KP_SLASH     &kp N4        &kp N5        &kp N6     &kp KP_MINUS        &kp RET       &kp LEFT      &kp DOWN     &kp RIGHT     &kp LSHFT
             // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤Nav├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-                 &kp KP_SLASH     &kp N1        &kp N2        &kp N3   &kp KP_MULTIPLY       &kp TAB    &kp C_VOL_DN  &kp C_VOL_UP  &kp LA(LC(DOT)) &kp LCTRL
+                    &kp N0        &kp N1        &kp N2        &kp N3       &kp RBKT          &kp TAB    &kp C_VOL_DN  &kp C_VOL_UP  &kp LA(LC(DOT)) &kp LCTRL
             // ╰─────────────┴─────────────┼─────────────┼─────────────┼─────────────┤ 1 ├─────────────┼─────────────┼─────────────┼─────────────┴─────────────╯
-                                              &kp SPACE     &kp BSPC       &kp N0            &kp RET      &kp SPACE       &trans
+                                               &kp TAB       &kp BSPC     &kp SPACE          &kp RET      &kp SPACE      &kp ESC
             //                             ╰─────────────┴─────────────┴─────────────╯Nav╰─────────────┴─────────────┴─────────────╯
             >;
         };
